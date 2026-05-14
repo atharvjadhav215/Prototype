@@ -2,8 +2,8 @@ import { createContext, useContext, useState } from "react";
 
 // Mock user — always "logged in" for prototype
 const MOCK_USER = {
-  name: "Ramesh Kumar",
-  email: "ramesh@agrimitra.com",
+  name: "Atharv Jadhav",
+  email: "jadhavatharv215@gmail.com",
   mobile: "9876543210",
   role: "farmer",
   state: "Maharashtra",

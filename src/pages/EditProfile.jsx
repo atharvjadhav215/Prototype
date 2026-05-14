@@ -8,9 +8,9 @@ export default function EditProfile() {
   const navigate = useNavigate();
   const { user, login } = useAuth();
   const [form, setForm] = useState({
-    name: user?.name || "Ramesh Kumar",
+    name: user?.name || "Atharv Jadhav",
     mobile: user?.mobile || "9876543210",
-    email: user?.email || "ramesh@agrimitra.com",
+    email: user?.email || "jadhavatharv215@gmail.com",
     state: user?.state || "Maharashtra",
     district: user?.district || "Pune",
     cropType: user?.cropType || "Rice",
@@ -71,7 +71,7 @@ export default function EditProfile() {
                 <label className="block text-sm font-semibold text-gray-700 mb-1.5">Category</label>
                 <select name="category" value={form.category} onChange={handleChange}
                   className="w-full px-4 py-3 border-2 border-emerald-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition">
-                  {["Small","Marginal","SC","ST","OBC","General"].map((c) => <option key={c}>{c}</option>)}
+                  {["Small", "Marginal", "SC", "ST", "OBC", "General"].map((c) => <option key={c}>{c}</option>)}
                 </select>
               </div>
             </div>

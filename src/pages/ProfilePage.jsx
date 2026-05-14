@@ -33,7 +33,7 @@ export default function ProfilePage() {
                 {user?.name?.charAt(0) || "R"}
               </div>
               <div className="flex-1 pt-4 md:pt-0 mt-3">
-                <h1 className="text-3xl font-bold text-gray-800">{user?.name || "Ramesh Kumar"}</h1>
+                <h1 className="text-3xl font-bold text-gray-800">{user?.name || "Atharv Jadhav"}</h1>
                 <p className="text-emerald-600 font-semibold capitalize">{user?.role || "Farmer"} • AgriMitra Member</p>
               </div>
               <button onClick={() => navigate("/profile/edit")} className="flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-emerald-500 to-green-600 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-transform">
@@ -44,7 +44,7 @@ export default function ProfilePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
               {[
                 { icon: Phone, label: "Mobile", value: user?.mobile || "9876543210" },
-                { icon: Mail, label: "Email", value: user?.email || "ramesh@agrimitra.com" },
+                { icon: Mail, label: "Email", value: user?.email || "jadhavatharv215@gmail.com" },
                 { icon: MapPin, label: "Location", value: `${user?.district || "Pune"}, ${user?.state || "Maharashtra"}` },
                 { icon: Leaf, label: "Crop Type", value: user?.cropType || "Rice, Wheat" },
               ].map(({ icon: Icon, label, value }) => (
